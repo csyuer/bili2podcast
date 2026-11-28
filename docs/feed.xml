@@ -5,7 +5,7 @@
 <link>https://csyuer.github.io/bili2podcast/</link>
 <description>由 Bili2Podcast 生成的个人播客订阅。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 13:59:07 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 14:00:33 GMT</lastBuildDate>
 <pubDate>Sun, 04 Oct 2026 04:57:44 GMT</pubDate>
 <generator>Bili2Podcast 1.0</generator>
 <ttl>60</ttl>
@@ -28,7 +28,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:18</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>55</itunes:episode>
+<itunes:episode>56</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P19 Lecture 19 结构主义与人类学</title>
@@ -41,7 +41,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:45</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>56</itunes:episode>
+<itunes:episode>57</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P20 Lecture 20 暴力与神圣：勒内·基拉尔</title>
@@ -54,7 +54,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:37</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>57</itunes:episode>
+<itunes:episode>58</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P21 Lecture 21 权力与考古学：米歇尔·福柯</title>
@@ -67,7 +67,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>42:29</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>58</itunes:episode>
+<itunes:episode>59</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P22 Lecture 22 法国后结构主义：德里达与解构</title>
@@ -80,7 +80,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>46:02</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>59</itunes:episode>
+<itunes:episode>60</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P23 Lecture 23 反政治：异见哲学</title>
@@ -93,7 +93,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>45:23</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>60</itunes:episode>
+<itunes:episode>61</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P24 Lecture 24 海德格尔之争</title>
@@ -106,7 +106,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>46:22</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>61</itunes:episode>
+<itunes:episode>62</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P25 Lecture 25 从现代性到后现代性</title>
@@ -119,7 +119,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>45:28</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>62</itunes:episode>
+<itunes:episode>63</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P1 Lecture 1 课程导论</title>
@@ -317,6 +317,19 @@
 <itunes:episode>53</itunes:episode>
 </item>
 <item>
+<title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P16 Lecture 16 《第二性》</title>
+<description><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P16 Lecture 16 《第二性》]]></description>
+<content:encoded><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P16 Lecture 16 《第二性》]]></content:encoded>
+<link>https://www.bilibili.com/video/BV1jQHr6NEmr?p=16</link>
+<guid isPermaLink="false">bili2podcast:ed8a500d9cdc</guid>
+<pubDate>Sun, 04 Oct 2026 04:57:44 GMT</pubDate>
+<enclosure url="https://github.com/csyuer/bili2podcast/releases/download/bili-ed8a500d9cdc/ed8a500d9cdc.m4a" length="22314151" type="audio/mp4"/>
+<itunes:author>KnowPi</itunes:author>
+<itunes:duration>45:17</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>54</itunes:episode>
+</item>
+<item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P17 Lecture 17 胡塞尔的孩子们：寻找他者</title>
 <description><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P17 Lecture 17 胡塞尔的孩子们：寻找他者]]></description>
 <content:encoded><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P17 Lecture 17 胡塞尔的孩子们：寻找他者]]></content:encoded>
@@ -327,7 +340,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>41:56</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>54</itunes:episode>
+<itunes:episode>55</itunes:episode>
 </item>
 <item>
 <title>终了！荡气回肠！水浒传结局好在哪儿？《水浒传》P50</title>
