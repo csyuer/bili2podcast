@@ -5,7 +5,7 @@
 <link>https://csyuer.github.io/bili2podcast/</link>
 <description>由 Bili2Podcast 生成的个人播客订阅。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 13:53:58 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 13:55:27 GMT</lastBuildDate>
 <pubDate>Sun, 04 Oct 2026 04:57:44 GMT</pubDate>
 <generator>Bili2Podcast 1.0</generator>
 <ttl>60</ttl>
@@ -28,7 +28,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:18</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>54</itunes:episode>
+<itunes:episode>55</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P19 Lecture 19 结构主义与人类学</title>
@@ -41,7 +41,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:45</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>55</itunes:episode>
+<itunes:episode>56</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P20 Lecture 20 暴力与神圣：勒内·基拉尔</title>
@@ -54,7 +54,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:37</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>56</itunes:episode>
+<itunes:episode>57</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P21 Lecture 21 权力与考古学：米歇尔·福柯</title>
@@ -67,7 +67,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>42:29</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>57</itunes:episode>
+<itunes:episode>58</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P22 Lecture 22 法国后结构主义：德里达与解构</title>
@@ -80,7 +80,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>46:02</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>58</itunes:episode>
+<itunes:episode>59</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P23 Lecture 23 反政治：异见哲学</title>
@@ -93,7 +93,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>45:23</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>59</itunes:episode>
+<itunes:episode>60</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P24 Lecture 24 海德格尔之争</title>
@@ -106,7 +106,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>46:22</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>60</itunes:episode>
+<itunes:episode>61</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P25 Lecture 25 从现代性到后现代性</title>
@@ -119,7 +119,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>45:28</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>61</itunes:episode>
+<itunes:episode>62</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P1 Lecture 1 课程导论</title>
@@ -174,6 +174,19 @@
 <itunes:episode>43</itunes:episode>
 </item>
 <item>
+<title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P5 Lecture 5 马克思主义</title>
+<description><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P5 Lecture 5 马克思主义]]></description>
+<content:encoded><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P5 Lecture 5 马克思主义]]></content:encoded>
+<link>https://www.bilibili.com/video/BV1jQHr6NEmr?p=5</link>
+<guid isPermaLink="false">bili2podcast:e14aec5282c1</guid>
+<pubDate>Sun, 04 Oct 2026 04:57:44 GMT</pubDate>
+<enclosure url="https://github.com/csyuer/bili2podcast/releases/download/bili-e14aec5282c1/e14aec5282c1.m4a" length="20777763" type="audio/mp4"/>
+<itunes:author>KnowPi</itunes:author>
+<itunes:duration>42:10</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:episode>44</itunes:episode>
+</item>
+<item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P6 Lecture 6 尼采与上帝之死</title>
 <description><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P6 Lecture 6 尼采与上帝之死]]></description>
 <content:encoded><![CDATA[【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P6 Lecture 6 尼采与上帝之死]]></content:encoded>
@@ -184,7 +197,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:41</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>44</itunes:episode>
+<itunes:episode>45</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P7 Lecture 7 亨利·柏格森：对实证主义的反叛</title>
@@ -197,7 +210,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:38</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>45</itunes:episode>
+<itunes:episode>46</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P8 Lecture 8 列宁主义：加速历史</title>
@@ -210,7 +223,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:14</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>46</itunes:episode>
+<itunes:episode>47</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P9 Lecture 9 弗洛伊德精神分析</title>
@@ -223,7 +236,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:30</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>47</itunes:episode>
+<itunes:episode>48</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P10 Lecture 10 现代主义与先锋派</title>
@@ -236,7 +249,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>43:34</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>48</itunes:episode>
+<itunes:episode>49</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P11 Lecture 11 现象学</title>
@@ -249,7 +262,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>43:46</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>49</itunes:episode>
+<itunes:episode>50</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P12 Lecture 12 海德格尔的存在主义</title>
@@ -262,7 +275,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:39</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>50</itunes:episode>
+<itunes:episode>51</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P13 Lecture 13 法国存在主义</title>
@@ -275,7 +288,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>45:18</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>51</itunes:episode>
+<itunes:episode>52</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P15 Lecture 15 汉娜·阿伦特：极权主义与恶的本质</title>
@@ -288,7 +301,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>44:30</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>52</itunes:episode>
+<itunes:episode>53</itunes:episode>
 </item>
 <item>
 <title>【逆天中配】耶鲁大学 尼采以来的欧洲思想史（全25讲）｜P17 Lecture 17 胡塞尔的孩子们：寻找他者</title>
@@ -301,7 +314,7 @@
 <itunes:author>KnowPi</itunes:author>
 <itunes:duration>41:56</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
-<itunes:episode>53</itunes:episode>
+<itunes:episode>54</itunes:episode>
 </item>
 <item>
 <title>终了！荡气回肠！水浒传结局好在哪儿？《水浒传》P50</title>
